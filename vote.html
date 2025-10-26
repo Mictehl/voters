@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vote Now</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <div class="main">
+    <div class="reg">
+      <h1>Vote for Your Candidate</h1>
+      <form action="vote.php" method="POST">
+        <label><input type="radio" name="candidate_id" value="1" required> Candidate 1</label><br>
+        <label><input type="radio" name="candidate_id" value="2" required> Candidate 2</label><br>
+        <label><input type="radio" name="candidate_id" value="3" required> Candidate 3</label><br><br>
+        <button type="submit">Submit Vote</button>
+      </form>
+      <p><a href="results.php">View Results</a></p>
+    </div>
+  </div>
+</body>
+</html>
