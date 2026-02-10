@@ -16,7 +16,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $result = $check->get_result();
 
     if ($result->num_rows > 0) {
-        echo "You have already voted!";
+        echo "You have already voted sir!";
     } else {
         $vote = $conn->prepare("INSERT INTO votes (user_id, candidate_id) VALUES (?, ?)");
         $vote->bind_param("ii", $user_id, $candidate_id);
